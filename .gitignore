@@ -1,0 +1,30 @@
+.env
+.env.local
+config/mosquitto/passwd
+config/frigate/*.db
+config/frigate/model_cache/
+config/frigate/.local/
+config/frigate/backup.db
+config/frigate/.jwt_secret
+config/frigate/.runtime_state.json
+config/frigate/.runtime_state.json.lock
+config/frigate/.exports
+config/frigate/.search_stats.json
+config/frigate/.vacuum
+config/frigate/go2rtc_homekit.yml
+__pycache__/
+*.egg-info/
+.pytest_cache/
+qa/out/
+qa/probe.py
+engine/build/
+*.egg-info/
+reports/
+
+# Rust build output
+engine/target/
+
+# Node/Next.js
+node_modules/
+.next/
+.turbo/
